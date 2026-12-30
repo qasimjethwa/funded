@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Funded — Travel the world. Pay for none of it.</title>
+<meta name="description" content="An eligibility-first finder for funded conferences, summits, ambassador programmes and research stays for students.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23111'/%3E%3Ctext x='50' y='72' font-size='72' font-family='Georgia,serif' font-style='italic' fill='%23faf9f6' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#opportunities">Skip to opportunities</a>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="masthead">
+      <p class="wordmark">Funded<span class="wordmark-dot" aria-hidden="true">.</span></p>
+      <p class="mono-label masthead-note">An open index for students<br>Est. Mumbai, 2026</p>
+    </div>
+
+    <h1>
+      <span class="line">Travel the world.</span>
+      <span class="line">Pay for <em>none</em> of it.</span>
+    </h1>
+    <div class="hero-row">
+      <p class="introducing">Introducing Funded.</p>
+      <p class="hero-sub">
+        Funded conferences, summits, ambassador programmes and research
+        stays — filtered by whether you can actually apply. If a rule
+        clearly rules you out, it disappears. If we cannot tell, we say so.
+        Nothing here promises you a seat; it stops you missing the door.
+      </p>
+    </div>
+
+    <figure class="photo-strip" aria-label="Destinations in the index">
+      <div class="strip-item">
+        <img src="assets/tokyo.jpg" alt="Shibuya Scramble Crossing at night, Tokyo" width="1200" height="800">
+        <figcaption>Tokyo, Japan</figcaption>
+      </div>
+      <div class="strip-item drop">
+        <img src="assets/heidelberg.jpg" alt="Heidelberg old town, castle and Old Bridge over the Neckar" width="1200" height="801">
+        <figcaption>Heidelberg, Germany</figcaption>
+      </div>
+      <div class="strip-item">
+        <img src="assets/seattle.jpg" alt="The Space Needle and Seattle skyline at sunset" width="1200" height="800">
+        <figcaption>Seattle, USA</figcaption>
+      </div>
+      <div class="strip-item drop">
+        <img src="assets/geneva.jpg" alt="The Jet d'Eau fountain on Lake Geneva" width="1200" height="800">
+        <figcaption>Geneva, Switzerland</figcaption>
+      </div>
+    </figure>
+
+    <dl class="stats" id="stats" aria-label="Index summary">
+      <div><dt class="mono-label">In the index</dt><dd id="stat-total">—</dd></div>
+      <div><dt class="mono-label">Open now</dt><dd id="stat-open">—</dd></div>
+      <div><dt class="mono-label">Closing in 30 days</dt><dd id="stat-closing">—</dd></div>
+      <div class="stats-note">
+        <p class="mono-label" id="dataset-note">Loading the index…</p>
+      </div>
+    </dl>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-labelledby="controls-heading">
+    <h2 id="controls-heading" class="section-head">
+      <span class="section-num">01</span> Who is applying?
+    </h2>
+
+    <form id="filters" autocomplete="off">
+      <div class="field-grid">
+        <div class="field">
+          <label for="age">Your age</label>
+          <input id="age" name="age" type="number" inputmode="numeric" min="10" max="99" placeholder="e.g. 20">
+        </div>
+        <div class="field">
+          <label for="year">Year of study</label>
+          <select id="year" name="year">
+            <option value="">Not set</option>
+            <option value="1">Year 1</option>
+            <option value="2">Year 2</option>
+            <option value="3">Year 3</option>
+            <option value="4">Year 4</option>
+            <option value="graduated">Graduated</option>
+            <option value="not-student">Not a student</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="based-in">Based in</label>
+          <select id="based-in" name="based-in">
+            <option value="">Not set</option>
+            <option value="India">India</option>
+            <option value="Other">Another country</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="field">Field</label>
+          <select id="field" name="field">
+            <option value="">Not set</option>
+            <option value="cs">Computer science</option>
+            <option value="ai-ml">AI / ML</option>
+            <option value="engineering">Engineering</option>
+            <option value="science">Science</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field-grid second">
+        <div class="field grow">
+          <label for="search">Search</label>
+          <input id="search" name="search" type="search" placeholder="Name, organiser, city…">
+        </div>
+        <div class="field">
+          <label for="type">Type</label>
+          <select id="type" name="type"><option value="all">All types</option></select>
+        </div>
+        <div class="field">
+          <label for="status">Status</label>
+          <select id="status" name="status">
+            <option value="all">Open + watch</option>
+            <option value="open">Open now</option>
+            <option value="watch">Watch</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="control-row">
+        <label class="check" for="show-ineligible">
+          <input id="show-ineligible" type="checkbox">
+          <span>Also show ones I clearly can't apply to</span>
+        </label>
+        <button type="button" id="reset" class="text-button">Reset all</button>
+      </div>
+      <p class="honesty">
+        “Looks eligible” means nothing in the stated rules rules you out —
+        always confirm on the official page. Your profile never leaves this
+        browser; there is no account and no tracking.
+      </p>
+    </form>
+  </section>
+
+  <section aria-labelledby="opportunities-heading" id="opportunities">
+    <h2 id="opportunities-heading" class="section-head">
+      <span class="section-num">02</span> The index
+    </h2>
+    <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
+    <div id="list"></div>
+    <div id="empty" class="empty" hidden>
+      <p class="empty-title">Nothing survives those filters.</p>
+      <p>That is the filter doing its job — or being too strict. Loosen one thing and look again.</p>
+      <button type="button" id="empty-reset" class="button">Reset filters</button>
+    </div>
+    <div id="error" class="empty" hidden>
+      <p class="empty-title">The index could not be loaded.</p>
+      <p id="error-detail">
+        Funded reads its dataset from <code>data/opportunities.json</code>.
+        If you opened this file directly from disk, your browser may block
+        that read — serve the folder over HTTP or use the live site instead.
+      </p>
+      <button type="button" id="retry" class="button">Try again</button>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap footer">
+  <p class="section-head"><span class="section-num">03</span> The fine print</p>
+  <div class="footer-cols">
+    <p>
+      Deadlines and coverage were verified on the date shown on each entry.
+      Programmes change rules without telling anyone, so always confirm on
+      the official page before you plan around a date. Funded does not
+      guarantee selection, funding, visas or travel.
+    </p>
+    <p>
+      Open source, MIT. Know a funded opportunity students keep missing?
+      Add it by pull request — one entry, one official link, one verified
+      date. Photographs show the destination named in each caption, not
+      the programme itself; credits in
+      <a href="assets/CREDITS.md">assets/CREDITS.md</a>.
+    </p>
+  </div>
+  <p class="footer-mark">Funded — travel the world. Pay for <em>none</em> of it.</p>
+</footer>
+
+<script src="eligibility.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
