@@ -1,0 +1,549 @@
+{
+  "opportunities": [
+    {
+      "checklist": [
+        "Watch official page for next application period",
+        "Check age 21+ and early-career/student eligibility in terms",
+        "Prepare application during stated application period",
+        "If selected, provide required information by acceptance-email date",
+        "Book travel through AWS designated travel agency"
+      ],
+      "covers": {
+        "flight": true,
+        "pass": true,
+        "stay": true,
+        "stipend": false
+      },
+      "coversNote": "Terms list full conference pass, roundtrip flight, hotel accommodations; no personal expenses eligible for reimbursement",
+      "deadline": null,
+      "deadlineNote": "Past cycle: official grant page says applications are now closed; no closing date stated on official page, next window not announced",
+      "eligibility": {
+        "countries": null,
+        "fields": [
+          "cs",
+          "ai-ml",
+          "engineering"
+        ],
+        "maxAge": null,
+        "minAge": 21,
+        "note": "Within first 5 years of technology career or a university student preparing for a career in technology, plus barriers/mission criterion and other terms.",
+        "studentOnly": false,
+        "years": null
+      },
+      "eventDates": "re:Invent 2027 save-the-date: 29 Nov–3 Dec 2027; grant window not announced",
+      "id": "aws-all-builders-welcome-grant-reinvent",
+      "location": "Las Vegas, USA",
+      "name": "AWS All Builders Welcome Grant (re:Invent)",
+      "org": "Amazon Web Services (AWS)",
+      "status": "watch",
+      "type": "conference-grant",
+      "url": "https://aws.amazon.com/events/reinvent/experiences/all-builders-welcome/",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "checklist": [
+        "Create/log in to PyCon US 2027 account",
+        "Submit travel grant application before deadline, requesting $2,000 or less for international travel unless extenuating",
+        "Do not register before grant decision",
+        "Accept/decline by 11 Mar 2027 if awarded",
+        "Attend, then upload receipts for reimbursement"
+      ],
+      "covers": {
+        "flight": true,
+        "pass": true,
+        "stay": true,
+        "stipend": false
+      },
+      "coversNote": "Airfare and lodging covered within limits; complimentary registration via promo code if approved; food/per diems not covered",
+      "deadline": "2027-02-19",
+      "deadlineNote": "Travel grant applications close 23:59:59 US Eastern",
+      "eligibility": {
+        "countries": null,
+        "fields": [
+          "cs"
+        ],
+        "maxAge": null,
+        "minAge": null,
+        "note": "For speakers, students, and other attendees who might otherwise not be able to attend; country/age limits not stated on official page.",
+        "studentOnly": false,
+        "years": null
+      },
+      "eventDates": "12–16 May 2027",
+      "id": "pycon-us-2027-travel-grants",
+      "location": "Long Beach, USA",
+      "name": "PyCon US 2027 Travel Grants",
+      "org": "Python Software Foundation / PyCon US",
+      "status": "open",
+      "type": "conference-grant",
+      "url": "https://us.pycon.org/2027/attend/travel-grants/",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "checklist": [
+        "Watch for next financial aid window",
+        "Complete financial aid application form when open",
+        "Respond to offer within seven days if awarded",
+        "Keep approved receipts; reimbursement after conference",
+        "Request visa invitation letter early if needed"
+      ],
+      "covers": {
+        "flight": null,
+        "pass": true,
+        "stay": true,
+        "stipend": null
+      },
+      "coversNote": "Intercontinental: up to 650€ travel reimbursements plus on-site ticket and hotel; flights may be declined if sustainable alternatives available",
+      "deadline": null,
+      "deadlineNote": "Past window: applications 21 Oct–27 Dec 2026, deadline 27 Dec 2026 23:59 CET; next window not announced",
+      "eligibility": {
+        "countries": "any",
+        "fields": [
+          "cs"
+        ],
+        "maxAge": null,
+        "minAge": null,
+        "note": "Open to anyone who needs financial assistance, with students and job seekers encouraged; Europe/neighbouring and intercontinental travel categories.",
+        "studentOnly": false,
+        "years": null
+      },
+      "eventDates": "20–22 April 2027 conference",
+      "id": "pycon-de-2027-financial-aid",
+      "location": "Heidelberg, Germany",
+      "name": "PyCon DE 2027 Financial Aid Programme",
+      "org": "PyCon DE",
+      "status": "watch",
+      "type": "conference-grant",
+      "url": "https://pycon.de/financial-aid/",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "checklist": [
+        "Submit grant request before 19 Jan 2027 AoE",
+        "Confirm grant by deadline in approval email if accepted",
+        "Book own accommodation; no direct accommodation offered",
+        "Request visa invitation letter promptly if needed",
+        "Attend and submit valid receipts after event for reimbursement"
+      ],
+      "covers": {
+        "flight": true,
+        "pass": true,
+        "stay": true,
+        "stipend": null
+      },
+      "coversNote": "Entry ticket plus travel/accommodation reimbursement up to 850€ from non-European countries; air travel may not be reimbursed if land alternatives exist",
+      "deadline": "2027-01-19",
+      "deadlineNote": "Grant applications open until 19 January 2027 AoE; exact time not stated",
+      "eligibility": {
+        "countries": "any",
+        "fields": [
+          "cs"
+        ],
+        "maxAge": null,
+        "minAge": null,
+        "note": "For people facing financial difficulties, minority groups, and Python community contributors/speakers; request only if truly needed.",
+        "studentOnly": false,
+        "years": null
+      },
+      "eventDates": "2–5 June 2027",
+      "id": "pycon-italia-2027-grants",
+      "location": "Bologna, Italy",
+      "name": "PyCon Italia 2027 Grants",
+      "org": "PyCon Italia",
+      "status": "open",
+      "type": "conference-grant",
+      "url": "https://2027.pycon.it/en/grants-info",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "checklist": [
+        "Check grants page for published deadline",
+        "Apply before that deadline via official grant form",
+        "Explain impact/community involvement and need",
+        "Note speakers are automatically entitled to a ticket",
+        "Email organisers with grant questions if needed"
+      ],
+      "covers": {
+        "flight": null,
+        "pass": null,
+        "stay": null,
+        "stipend": null
+      },
+      "coversNote": "Some expenses could include travel, hotel, registration, etc.; amounts/guarantees not stated on official page",
+      "deadline": null,
+      "deadlineNote": "Official page says grant applications are open and deadline will be published; homepage lists grant deadline in January 2027, date to be announced",
+      "eligibility": {
+        "countries": null,
+        "fields": [
+          "cs"
+        ],
+        "maxAge": null,
+        "minAge": null,
+        "note": "For those who might otherwise not attend, prioritising under-represented or marginalized groups; student/age/country limits not stated.",
+        "studentOnly": false,
+        "years": null
+      },
+      "eventDates": "22–24 April 2027",
+      "id": "pycon-portugal-2027-opportunity-grants",
+      "location": "Leiria, Portugal",
+      "name": "PyCon Portugal 2027 Opportunity Grants",
+      "org": "PyCon Portugal",
+      "status": "watch",
+      "type": "conference-grant",
+      "url": "https://2027.pycon.pt/information/grants/",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "checklist": [
+        "Review USENIX Conference Grant Programs page",
+        "Submit one student grant application by 16 Feb 2027",
+        "Provide proof of student status by deadline",
+        "Do not register until grant notification",
+        "Attend all three conference days"
+      ],
+      "covers": {
+        "flight": true,
+        "pass": true,
+        "stay": true,
+        "stipend": null
+      },
+      "coversNote": "Help pay travel, accommodations, registration; complimentary registration plus travel funds for hotel/airfare, rarely complete costs",
+      "deadline": "2027-02-16",
+      "deadlineNote": "Grant applications due Tuesday 16 February 2027; time/timezone not stated on official page",
+      "eligibility": {
+        "countries": null,
+        "fields": [
+          "cs",
+          "engineering"
+        ],
+        "maxAge": null,
+        "minAge": null,
+        "note": "Limited grants for full-time students; graduate priority with undergraduates in relevant research considered, postdocs not eligible for student grants.",
+        "studentOnly": true,
+        "years": null
+      },
+      "eventDates": "12–14 April 2027",
+      "id": "srecon27-americas-student-grants",
+      "location": "Seattle, USA",
+      "name": "SREcon27 Americas Student Grants",
+      "org": "USENIX",
+      "status": "open",
+      "type": "conference-grant",
+      "url": "https://www.usenix.org/conference/srecon27americas/grants",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "checklist": [
+        "Check the official scholarships page for a newly listed scholarship",
+        "Check that scholarship's own eligibility criteria before applying",
+        "Apply for the scholarship(s) you are eligible for; you may apply for more than one but can only win one",
+        "Review your acceptance form for full details of what is included"
+      ],
+      "covers": {
+        "flight": true,
+        "pass": true,
+        "stay": true,
+        "stipend": null
+      },
+      "coversNote": "Most scholarships cover the costs of: Access to the One Young World Summit; Hotel accommodation on a shared basis; Catering; The cost of travel to and from the Summit location",
+      "deadline": null,
+      "deadlineNote": "No scholarship opportunities open at this time on official page; last flagship Leading Scholarship 2026 was rolling-basis, scholars notified June to October 2026, for 3-6 November 2026 Cape Town Summit (past)",
+      "eligibility": {
+        "countries": null,
+        "fields": [
+          "any"
+        ],
+        "maxAge": null,
+        "minAge": null,
+        "note": "Each scholarship programme has its own set of eligibility criteria; scholarship places are open to all, with priority to first-time Summit attendees.",
+        "studentOnly": false,
+        "years": null
+      },
+      "eventDates": "28 September – 1 October 2027",
+      "id": "one-young-world-summit-scholarship",
+      "location": "Tokyo, Japan",
+      "name": "One Young World Summit Scholarship",
+      "org": "One Young World",
+      "status": "watch",
+      "type": "summit",
+      "url": "https://www.oneyoungworld.com/scholarships?field_impact_country_target_id_1=All&field_impact_country_target_id=All&field_impact_sdg_target_id=All&field_impact_category_target_id=All&field_impact_year_target_id=All&page=29",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "checklist": [
+        "Validate student status through the GitHub Student Developer Pack",
+        "Wait for the July application window and submit the application form",
+        "Check email about two weeks after applications close for status and video-resume instructions",
+        "Submit the video resume if instructed",
+        "If accepted, start Campus Experts training and onboarding"
+      ],
+      "covers": {
+        "flight": null,
+        "pass": null,
+        "stay": null,
+        "stipend": null
+      },
+      "coversNote": "Campus Experts have access to resources and support from GitHub, such as swag, sponsorship, and the opportunity to attend events like GitHub Universe; flight, stay, pass and stipend coverage not stated on official page",
+      "deadline": null,
+      "deadlineNote": "Applications open every July for a full month; July 2026 window is past as of 2026-12-30 and no exact next-cycle date is stated on official page",
+      "eligibility": {
+        "countries": null,
+        "fields": [
+          "any"
+        ],
+        "maxAge": null,
+        "minAge": 18,
+        "note": "Must be at least 18, enrolled in a formal higher education institution with more than one year left before graduating, a GitHub user for at least six months, and validate student status through the GitHub Student Developer Pack.",
+        "studentOnly": true,
+        "years": null
+      },
+      "eventDates": null,
+      "id": "github-campus-experts",
+      "location": "Remote/Global",
+      "name": "GitHub Campus Experts",
+      "org": "GitHub",
+      "status": "watch",
+      "type": "ambassador",
+      "url": "https://docs.github.com/en/education/about-github-education/use-github-at-your-educational-institution/applying-to-be-a-github-campus-expert",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "checklist": [
+        "Register via StudentAmbassadors.com using the Get Started button; no application required",
+        "Complete registration with details about yourself, your university and interests",
+        "Watch inbox over the following few days for next-steps email and handbook link",
+        "Complete the registration activities aligned to your interests",
+        "Receive invitation and onboard as a Student Ambassador"
+      ],
+      "covers": {
+        "flight": null,
+        "pass": null,
+        "stay": null,
+        "stipend": null
+      },
+      "coversNote": "Unlock program benefits, including Microsoft 365, Visual Studio Enterprise, $150 USD monthly Azure credits, badges, swag, and more; flight, stay, pass and stipend coverage not stated on official page",
+      "deadline": null,
+      "deadlineNote": "Rolling registration stated as register now with no application required; no deadline stated on official page, so not marked open under the future-deadline rule",
+      "eligibility": {
+        "countries": null,
+        "fields": [
+          "any"
+        ],
+        "maxAge": null,
+        "minAge": null,
+        "note": "Open to students across all degree fields and levels, including those attending 2- or 4-year universities and studying part-time or full-time; age limit not stated on official page opened.",
+        "studentOnly": true,
+        "years": null
+      },
+      "eventDates": null,
+      "id": "microsoft-student-ambassadors",
+      "location": "Remote/Global",
+      "name": "Microsoft Student Ambassadors",
+      "org": "Microsoft",
+      "status": "watch",
+      "type": "ambassador",
+      "url": "https://learn.microsoft.com/en-us/training/student-hub/become-a-student-ambassador",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "checklist": [
+        "Confirm B.Sc./M.Sc. in computer science, mathematics, engineering or physics with at least 3 years completed by June 2027",
+        "Prepare CV in English, most recent official academic transcript, academic reference letter dated less than 12 months, and enrolment certificate (PDF, English or French)",
+        "Optionally prepare a motivation letter indicating preferred area of work",
+        "Submit through the CERN careers portal before the deadline — documents cannot be added after completion"
+      ],
+      "covers": {
+        "flight": true,
+        "pass": null,
+        "stay": null,
+        "stipend": true
+      },
+      "coversNote": "Allowance: 94 CHF per calendar day; Travel allowance on a lump sum basis at the end of your stay; Assistance to find accommodation",
+      "deadline": "2027-01-21",
+      "deadlineNote": "Application deadline 21 January 2027 at 23:59 (Geneva time)",
+      "eligibility": {
+        "countries": "any",
+        "fields": [
+          "cs",
+          "engineering",
+          "science"
+        ],
+        "maxAge": null,
+        "minAge": null,
+        "note": "Bachelor or Master student (not PhD) with a strong computing profile who will have completed at least 6 semesters (3 academic years) by summer 2027 and remains registered as a student during the stay.",
+        "studentOnly": true,
+        "years": null
+      },
+      "eventDates": "9 weeks starting 21 June or 28 June 2027 (June–August 2027)",
+      "id": "cern-openlab-summer-student-programme",
+      "location": "Geneva, Switzerland",
+      "name": "CERN openlab Summer Student Programme",
+      "org": "CERN openlab",
+      "status": "open",
+      "type": "research-stay",
+      "url": "https://openlab.cern/cern-openlab-summer-student-programme/",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "checklist": [
+        "Choose up to two hosting labs from the published list, in order of preference",
+        "Prepare 700–1000 word personal statement, CV, scanned academic transcript with grading legend, and GPA",
+        "Provide TOEFL/IELTS score unless English is your first language or you had 8 years continuous English-medium education",
+        "Ask a science professor to complete the online recommendation form by the same deadline — application is invalid without it",
+        "Watch the official UTRIP page for the next application period announcement"
+      ],
+      "covers": {
+        "flight": true,
+        "pass": null,
+        "stay": true,
+        "stipend": true
+      },
+      "coversNote": "free housing will be provided for the duration of the stay for all participants; one-time allowance 140,000/160,000/170,000 JPY by university location to support both the round trip airfare to Japan and daily expenses, paid upon arrival",
+      "deadline": null,
+      "deadlineNote": "Closed: UTRIP 2027 application period was 12 November – 25 December 2026 until 17:00 Japan Standard Time (GMT+0900); recommendation form same deadline. Next window not announced on official page.",
+      "eligibility": {
+        "countries": null,
+        "fields": [
+          "science"
+        ],
+        "maxAge": null,
+        "minAge": null,
+        "note": "Bachelor's student in a natural science or related field at a university outside Japan, at least one full year completed at application, expected to return to the degree after UTRIP; priority to 3rd year of a 4-year or 2nd year of a 3-year bachelor's, other years encouraged.",
+        "studentOnly": true,
+        "years": [
+          2,
+          3,
+          4
+        ]
+      },
+      "eventDates": "23 June – 3 August 2027 (six consecutive weeks)",
+      "id": "utrip-university-of-tokyo",
+      "location": "Tokyo, Japan",
+      "name": "University of Tokyo Research Internship Program (UTRIP)",
+      "org": "Graduate School of Science, University of Tokyo",
+      "status": "watch",
+      "type": "research-stay",
+      "url": "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "checklist": [
+        "Browse the 2027 research positions published 14 December 2026 and shortlist projects",
+        "Read the programme FAQ/how-to-apply pages before the window opens",
+        "Apply during 7–31 January 2027 only — strict deadline 23:59 UTC+2",
+        "Plan for on-site full-time work in Otaniemi, Espoo/Helsinki for 12 weeks June–August"
+      ],
+      "covers": {
+        "flight": true,
+        "pass": null,
+        "stay": null,
+        "stipend": true
+      },
+      "coversNote": "Salary: 2000+ EUR/month depending on # of years of study; modest travel bonus (400/800EUR for those coming from inside/outside Europe); assistance finding low-cost student housing",
+      "deadline": "2027-01-31",
+      "deadlineNote": "Application period 7–31 January 2027, deadline 31 January 2027 23:59 (UTC+2); not yet open on 2026-12-30 — projects posted 14 December 2026",
+      "eligibility": {
+        "countries": "any",
+        "fields": [
+          "science",
+          "engineering"
+        ],
+        "maxAge": null,
+        "minAge": null,
+        "note": "Open to bachelor's, master's, and—in exceptional cases—doctoral students worldwide; employed as a full-time research assistant, remote employment is not possible.",
+        "studentOnly": true,
+        "years": null
+      },
+      "eventDates": "12 weeks June–August 2027 (flexible depending on research group)",
+      "id": "aalto-asci-international-summer-research",
+      "location": "Espoo / Helsinki, Finland",
+      "name": "Aalto University Science Institute (AScI) International Summer Research Programme",
+      "org": "Aalto University Science Institute (AScI)",
+      "status": "watch",
+      "type": "research-stay",
+      "url": "https://www.aalto.fi/en/aalto-university-science-institute-asci/aalto-university-science-institute-international-summer-research-programme",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "checklist": [
+        "Pick one project only (you may name a second choice in the motivation letter)",
+        "Prepare max. one-page motivation letter, CV with degree start/expected end dates, and max. half-page research plan (or a PDF stating no research experience)",
+        "Enter referee name/email in the ESO Recruitment Portal well before the deadline so they can upload the one reference letter by 31 January 2027 23:59 CET",
+        "Submit only through the ESO Recruitment Portal — one application per person, no email submissions"
+      ],
+      "covers": {
+        "flight": true,
+        "pass": null,
+        "stay": true,
+        "stipend": true
+      },
+      "coversNote": "ESO books and pays for your travel to and from Garching in advance, including international economy-class flights or rail from any country; shared apartment arranged, paid through a modest stipend covering accommodation and basic living expenses including food; visa fees are not covered",
+      "deadline": "2027-01-31",
+      "deadlineNote": "Applications open 7 December 2026; deadline for application and reference letter 31 January 2027, 23:59 CET",
+      "eligibility": {
+        "countries": "any",
+        "fields": [
+          "cs",
+          "engineering",
+          "science"
+        ],
+        "maxAge": null,
+        "minAge": null,
+        "note": "University students in any STEM field who have not started a PhD and will have completed at least two years of university studies by 30 June 2027; completed bachelor's/master's graduates who have not started a PhD may also apply; any nationality, priority to ESO Member States, Chile and Australia.",
+        "studentOnly": false,
+        "years": [
+          2,
+          3,
+          4
+        ]
+      },
+      "eventDates": "28 June – 6 August 2027 (full six weeks, in person)",
+      "id": "eso-summer-research-programme",
+      "location": "Garching, Germany",
+      "name": "ESO Summer Research Programme",
+      "org": "European Southern Observatory (ESO)",
+      "status": "open",
+      "type": "research-stay",
+      "url": "https://www.eso.org/sci/meetings/2027/SummerResearch2027/eligibilitydates.html",
+      "verifiedOn": "2026-12-30"
+    },
+    {
+      "checklist": [
+        "Decide summer vs non-summer start and work back from the 1 November / 5-months-ahead rule",
+        "Prepare CV, transcripts, contact information for at least one reference, and optional motivation letter",
+        "Optionally indicate preferred faculty members/institutes and internship period",
+        "Submit one application online via the MPI-CIS application portal — email applications are not accepted"
+      ],
+      "covers": {
+        "flight": true,
+        "pass": null,
+        "stay": true,
+        "stipend": true
+      },
+      "coversNote": "All internships are fully funded, covering living costs, housing and roundtrip travel costs; monthly stipend sufficient to comfortably cover living costs",
+      "deadline": null,
+      "deadlineNote": "Summer starts (May–August): strict deadline 1 November of the previous year (1 Nov 2026 for summer 2027, now past). Non-summer starts: no fixed deadline, apply at least 5 months before intended start date.",
+      "eligibility": {
+        "countries": "any",
+        "fields": [
+          "cs"
+        ],
+        "maxAge": null,
+        "minAge": null,
+        "note": "Exceptional Bachelor's, Master's and Doctoral students worldwide (industry applicants interested in academic CS research may also apply) with background roughly equivalent to the first three years of a CS bachelor's by internship start.",
+        "studentOnly": false,
+        "years": null
+      },
+      "eventDates": "Typically 12–14 weeks, any time of year; most start May–August",
+      "id": "mpi-cis-research-internships",
+      "location": "Saarbrücken, Kaiserslautern or Bochum, Germany",
+      "name": "Research Internships at Max Planck Institutes in Computer Science",
+      "org": "Max Planck Institutes for Informatics, Software Systems, and Security and Privacy (MPI-CIS)",
+      "status": "watch",
+      "type": "research-stay",
+      "url": "https://www.cis.mpg.de/internships/",
+      "verifiedOn": "2026-12-30"
+    }
+  ],
+  "verifiedOn": "2026-12-30",
+  "version": 1
+}
